@@ -1,0 +1,161 @@
+<!DOCTYPE html><html><head>
+		<meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+		<link rel="StyleSheet" type="text/css" href="css/form.css"/>
+		<title>Form Nhập</title>
+</head><body>
+	<div style="display: flex;">
+<div>
+		<form id="form1" method="post" action="index.html">
+			<div>
+				<label class="HangMoi">Họ tên:</label>
+				<input type="text" id="hoten" name="hoten" class="TruongBatbuoc"/>
+				<span id="loi_hoten" class="Baoloi" ></span>
+				<br/>
+			</div>
+			<div>
+				<label class="HangMoi">Địa chỉ:</label>
+				<input type="text" id="diachi" name="diachi"/>
+				<br/>
+			</div>
+			<div>
+				<label class="HangMoi">Giới tính:</label>
+				
+				<label class="radio-container">
+					<input type="radio" id="nam" name="gioitinh" checked="checked"/> Nam
+					<span class="checkmark"></span>
+					<span class="checkmark2"></span>
+				</label>
+
+				<label class="radio-container">
+					<input type="radio" id="nu" name="gioitinh"/> Nữ
+					<span class="checkmark"></span>
+					<span class="checkmark2"></span>
+				</label>
+				<br/>
+			</div>
+			<div>
+				<label class="HangMoi">Ngày sinh:</label>
+				<input type="text" id="ngaysinh" name="ngaysinh" placeholder="nn/tt/nnnn" class="TruongBatbuoc"/>
+				<span id="loi_ngaysinh" class="Baoloi" ></span>
+				<br/>
+			</div>
+			<div>
+				<label class="HangMoi">E-mail:</label>
+				<input type="text" id="email" name="email" class="TruongBatbuoc"/>
+				<span id="loi_email" class="Baoloi" ></span>
+				<br/>
+			</div>
+			<div>
+
+				<label class="HangMoi">Điện thoại:</label>
+				<input type="text" id="codinh" name="codinh"
+					onkeyup="javascript:DoKeyup(event, this, 'english');"/>
+				<br/>
+
+			</div>
+			<div>
+				<label class="HangMoi">Khóa đăng ký:</label>
+
+				<label class="checkbox-container">
+					<input type="checkbox" id="english" name="english"
+						onkeyup="javascript:DoKeyup(event, this, 'quantri');"/> Tiếng Anh
+					<span class="checkmark"></span>
+					<span class="checkmark2"></span>
+				</label>
+				
+				<label class="checkbox-container">
+					<input type="checkbox" id="quantri" name="quantri"
+					onkeyup="javascript:DoKeyup(event, this, 'it');"/> Quản trị
+					<span class="checkmark"></span>
+					<span class="checkmark2"></span>
+				</label>
+
+				<label class="checkbox-container">
+					<input type="checkbox" id="it" name="it"
+					onkeyup="javascript:DoKeyup(event, this, 'username');"/> CNTT
+					<span class="checkmark"></span>
+					<span class="checkmark2"></span>
+				</label>
+				<br/>
+			
+			</div>
+			<div>
+				<label class="HangMoi">Tên sử dụng:</label>
+				<input type="text" id="username" name="username" class="TruongBatbuoc"
+					onkeyup="javascript:DoKeyup(event, this, 'pass');"/>
+				<span id="loi_username" class="Baoloi" ></span>
+				<br/>
+			</div>
+			<div>
+				<label class="HangMoi">Mật khẩu:</label>
+				<input type="password" id="pass" name="pass" class="TruongBatbuoc"
+					onkeyup="javascript:DoKeyup(event, this, 'repass');"/>
+				<span id="loi_pass" class="Baoloi"></span>
+				<br/>
+			</div>
+			<div>
+				<label class="HangMoi">Gõ lại mật khẩu:</label>
+				<input type="password" id="repass" name="repass" class="TruongBatbuoc"
+					onkeyup="javascript:DoKeyup(event, this, 'ghichu');"/>
+				<span id="loi_repass" class="Baoloi" ></span>
+				<br/>
+			</div>
+			<div>
+				<label class="HangMoi">Ghi chú:</label>
+				<textarea id="ghichu" name="ghichu"></textarea>
+				<br/>
+			</div>
+			<div>
+				<label class="HangMoi">&nbsp;</label>
+				<img class="preview nodisplay" src="" style="height:200px;"/>
+				<br/>
+			</div>
+			<div>
+				<label class="HangMoi">Ảnh chân dung:</label>
+				<input type="file" name="FileUpload1" id="FileUpload1" accept=".png,.jpg" />
+				<br/>
+			</div>
+			<div>
+				<label class="HangMoi">&nbsp;</label>
+				<input type="button" onclick = "javascript:Chapnhan();" value="Chấp nhận"/>
+				<input type="button" onclick = "javascript:Boqua();" value="Bỏ qua"/>
+				<br/>
+			</div>
+		</form>
+	
+	</div>
+		<script type="text/javascript" src="js/form.js"></script>
+		<div>
+		<div id="displayArea" style="margin-left: 20px;">
+			<h3>Thông tin nhập:</h3>
+			<p><strong>Họ tên: </strong><span id="display_hoten"></span></p>
+			<p><strong>Địa chỉ: </strong><span id="display_diachi"></span></p>
+			<p><strong>Giới tính: </strong><span id="display_gioitinh"></span></p>
+			<p><strong>Ngày sinh: </strong><span id="display_ngaysinh"></span></p>
+			<p><strong>Email: </strong><span id="display_email"></span></p>
+			<p><strong>Điện thoại: </strong><span id="display_codinh"></span></p>
+			<p><strong>Tên sử dụng: </strong><span id="display_username"></span></p>
+			<p><strong>Mật khẩu: </strong><span id="display_pass"></span></p>
+			<p><strong>Gõ lại mật khẩu: </strong><span id="display_repass"></span></p>
+		</div>
+	</div>
+	</div>
+		<script>
+			function Chapnhan() {
+				// Lấy các giá trị từ form
+				document.getElementById("display_hoten").innerText = document.getElementById("hoten").value;
+				document.getElementById("display_diachi").innerText = document.getElementById("diachi").value;
+	
+				// Lấy giá trị giới tính
+				var gioitinh = document.querySelector('input[name="gioitinh"]:checked').value;
+				document.getElementById("display_gioitinh").innerText = gioitinh;
+	
+				document.getElementById("display_ngaysinh").innerText = document.getElementById("ngaysinh").value;
+				document.getElementById("display_email").innerText = document.getElementById("email").value;
+				document.getElementById("display_codinh").innerText = document.getElementById("codinh").value;
+				document.getElementById("display_username").innerText = document.getElementById("username").value;
+				document.getElementById("display_pass").innerText = document.getElementById("pass").value;
+				document.getElementById("display_repass").innerText = document.getElementById("repass").value;
+			}
+		</script>
+</body></html>

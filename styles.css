@@ -1,0 +1,187 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+header {
+    position: fixed;
+    background-image: url('../images/Screenshot\ 2024-08-17\ 145142.png');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    
+    
+    top:0;
+    left: 0;
+    width: 100%;
+    color: white;
+    padding: 10px 0;
+}
+header h1 {
+    display: inline;
+    padding-top: 0px;   
+    padding-bottom: 0px;
+    margin: 0; 
+  }
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 0 20px;
+    left: 100px;
+}
+
+
+.nav-left, .nav-right {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+}
+
+.nav-left li, .nav-right li {
+    margin: 0 10px;
+}
+
+.nav-left a {
+    color: #d8e5e4;
+    text-decoration: none;
+    padding: 5px 10px;
+    display: block;
+}
+.nav-right{
+    position: relative;
+    bottom: 20px;
+}
+.nav-right a {
+    color: #007bff;
+    text-decoration: none;
+    padding: 5px 10px;
+    display: block;
+   
+}
+.sub-menu{
+    position:absolute;
+    list-style-type:none;
+    visibility: hidden;
+    color: #333;
+    border: 1px solid #463d3d;
+    background-color: #f1f5f5;
+    transition: 0.3s;
+    padding-left: 0px;
+    padding-right: 0px;
+}
+.services:hover .sub-menu{
+    visibility: visible;
+  
+}
+.sub-menu a{
+    color: #333;
+}
+.sub-menu li:hover{
+
+    background-color: #007bff;
+    border-color: #007bff;
+}
+footer {
+    background-color: #333;
+    color: white;
+    text-align: center;
+    padding: 10px;
+    position: fixed;
+    width: 100%;
+    bottom: 0;
+}
+h1 {
+    padding-left: 276px; /* Thay đổi giá trị theo nhu cầu của bạn */
+}
+.index,.book_service,.bills,.services,.statistics {
+    display: inline-block;
+    padding: 5px 10px;
+    font-size: 16px;
+    font-weight: bold;
+    color: white;
+    background-color: #007bff;
+    border: 2px solid #007bff;
+    border-radius: 10px;
+    text-align: center;
+    cursor: pointer;
+    transition: background-color 0.3s, border-color 0.3s;
+  }
+  
+  .index:hover,.book_service:hover,.bills:hover,.services:hover,.statistics:hover {
+    padding: 10px 15px;
+    font-size: 21px;
+    background-color: #0056b3;
+    border-color: #0056b3;
+  }
+  .login,.register {
+    display: inline-block;
+    padding: 5px 10px;
+    font-size: 16px;
+    font-weight: bold;
+    color: white;
+    background-color: #d8e5e4;
+    border: 2px solid #d8e5e4;
+    border-radius: 10px;
+    text-align: center;
+    cursor: pointer;
+    transition: background-color 0.3s, border-color 0.3s;
+  }
+  
+  .login:hover,.register:hover {
+    background-color: #d12929;
+    border-color: #d12929;
+  }
+.nav-left .hieu a {
+     color: rgb(16, 13, 13) !important;
+}
+
+.imagehotel{
+    margin-left: px;
+    background-repeat: no-repeat;
+  }
+  .hieu {
+    display: inline-block;
+    padding: 5px 10px;
+    font-size: 16px;
+    font-weight: bold;
+    background-color: #f2f4f7;
+    border: 2px solid #007bff;
+    border-radius: 10px;
+    text-align: center;
+    cursor: pointer;
+    transition: background-color 0.3s, border-color 0.3s;
+  }
+.interfacehotel{
+    display: flex;
+    justify-content: space-between;
+            align-items: center;
+            border: 2px solid #007bff;
+    border-radius: 10px;
+    margin-bottom: 10px;
+  }
+main{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-top: 200px;
+    padding-left: 110px;
+    padding-right: 180px;
+}
+.cac{
+    margin-bottom: 50px;
+    padding-top: 0px;
+}
+.hosthotelimage{
+    width: 200px;
+    height: 130px;
+  }
+
+.information{
+    width: 300px;
+}

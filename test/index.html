@@ -1,0 +1,62 @@
+<!DOCTYPE html><html><head>
+    <TITLE>Form Thực Đơn</TITLE>
+	<META http-equiv='Content-Type' content="text/html" charset ="UTF-8">
+    <link rel="stylesheet" href="style.css">
+
+</head><body  leftmargin="0" rightmargin="0" topmargin="0" bottommargin="0">
+ <table>
+	<tr>
+		<td valign="top">
+		<table cellspacing="0">
+			<tr>
+				<td class="portalModTd" onMouseOver="javascript:tdMouseOver(this);" onMouseOut="javascript:tdMouseOut(this);"  onclick="javascript:avoid(this);" title="Quản lý cán bộ (Đăng ký thông tin)
+">&raquo; Quản lý cán bộ (Đăng ký thông tin)
+</td>
+<td><td id="content" valign="bottom"></td>
+
+</tr>
+			<tr>
+				<td class="portalModTd" onMouseOver="javascript:tdMouseOver(this);" onMouseOut="javascript:tdMouseOut(this);" onclick="javascript:avoid(this);" title="Phân quyền">&raquo; Phân quyền</td></tr>
+			<tr>
+				<td class="portalModTd" onMouseOver="javascript:tdMouseOver(this);" onMouseOut="javascript:tdMouseOut(this);"  onclick="javascript:avoid(this);" title="Cổng thông tin đào tạo và người học
+">&raquo; Cổng thông tin đào tạo và người học
+</td></tr>
+			<tr>
+				<td class="portalModTd" onMouseOver="javascript:tdMouseOver(this);" onMouseOut="javascript:tdMouseOut(this);"  onclick="javascript:avoid(this);" title="Quản lý văn bản và hồ sơ công việc
+">&raquo; Quản lý văn bản và hồ sơ công việc
+</td></tr>
+				<tr>
+					<td class="portalModTd" onMouseOver="javascript:tdMouseOver(this);" onMouseOut="javascript:tdMouseOut(this);" onclick="javascript:avoid(this);" title="Hành chính công">&raquo; Hành chính công</td></tr>
+				<tr>
+					<td class="portalModTd" onMouseOver="javascript:tdMouseOver(this);" onMouseOut="javascript:tdMouseOut(this);"  onclick="javascript:avoid(this);" title="Hệ thống  thông tin báo cáo
+">&raquo; Hệ thống  thông tin báo cáo
+</td></tr>
+			</table>
+		</td>
+		<td id="content" valign="bottom">
+		</td>
+	</table>
+	<script type="text/javascript">
+		sel_ = null;
+		function avoid(r) {
+			if (sel_ != null) {
+				sel_.className = "portalModTd";
+			}
+			sel_ = r;
+			sel_.className = "portalModTdSelected";
+			document.getElementById("content").innerHTML = sel_.innerHTML;
+		}
+
+		function tdMouseOver(r) {
+			if (r != sel_)	{
+				r.className='portalModTdHover';
+			}
+		}
+
+		function tdMouseOut(r) {
+			if (r != sel_) {
+				r.className='portalModTd';
+			}
+		}
+	</script>
+</body></html>
