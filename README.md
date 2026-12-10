@@ -1210,3 +1210,54 @@ Không phải thuộc tính nào cũng được cấu hình trong XML.
 - Không kết luận lỗ hổng chỉ dựa trên việc thiếu một thuộc tính; cần đánh giá ngữ cảnh và khả năng khai thác thực tế.
 
 <img width="1052" height="516" alt="image" src="https://github.com/user-attachments/assets/1ed7e16b-e880-4cdd-b8c3-dac19256a61b" />
+
+
+
+Danh sách Android trên OWASP MASTG
+Đây là danh sách theo mã định danh trên trang OWASP, không phải thứ tự ưu tiên học:
+ID	Ứng dụng	Trạng thái
+MASTG-APP-0001	AndroGoat	Current
+MASTG-APP-0002	Android License Validator	Current
+MASTG-APP-0003	Android UnCrackable L1	Current
+MASTG-APP-0004	Android UnCrackable L2	Current
+MASTG-APP-0005	Android UnCrackable L3	Current
+MASTG-APP-0006	Digitalbank	Current
+MASTG-APP-0007	DIVA Android	Current
+MASTG-APP-0008	DodoVulnerableBank	Current
+MASTG-APP-0009	DVHMA	Current
+MASTG-APP-0010	InsecureBankv2	Current
+MASTG-APP-0011	MASTG Hacking Playground (Java)	Current
+MASTG-APP-0012	MASTG Hacking Playground (Kotlin)	Current
+MASTG-APP-0013	OVAA	Current
+MASTG-APP-0014	InsecureShop	Deprecated
+MASTG-APP-0015	Android UnCrackable L4	Current
+MASTG-APP-0016	Finstergram	Current
+MASTG-APP-0017	Disable-flutter-tls-verification	Current
+MASTG-APP-0018	MASTestApp-Android-NETWORK	Current
+MASTG-APP-0029	BugBazaar	Current
+MASTG-APP-0031	VulnForum	Current
+MASTG-APP-0032	RootBeer Sample	Current
+MASTG-APP-0033	Android RASP Sample	Current
+
+Nguồn: OWASP MASTG – Reference Applications. 
+OWASP Mobile Application Security
+
+2. Tại sao danh sách trước khác?
+Có ba điểm cần phân biệt:
+- MASTG Reference Applications: Danh mục ứng dụng được OWASP liệt kê làm tài liệu đào tạo.
+- MASTG Crackmes: Các ứng dụng thử thách Reverse Engineering.
+- Các ứng dụng Android vulnerable khác: Có thể dùng để luyện tập nhưng không đồng nghĩa được OWASP duy trì.
+OWASP cũng ghi rõ chỉ các MASTG Apps và Crackmes được dự án MAS kiểm thử và duy trì. 
+OWASP Mobile Application Security+1
+
+3. Nên học theo thứ tự nào?
+Nếu mục tiêu là Android Pentester, mình đề xuất:
+1. InsecureBankv2 – Authentication, Authorization, API, Storage.
+2. AndroGoat – Network, WebView, Storage, Platform.
+3. MASTG Hacking Playground Java – Thực hành theo test case.
+4. MASTG Hacking Playground Kotlin – Đối chiếu ứng dụng Kotlin.
+5. DIVA Android – Các thử thách bảo mật cơ bản.
+6. UnCrackable L1–L4 – Reverse Engineering và Runtime Protection.
+Đây là thứ tự học đề xuất, không phải thứ hạng do OWASP công bố.
+
+Một lưu ý quan trọng: Không nên hiểu rằng cài đủ 22 ứng dụng là hoàn thành OWASP Mobile Pentest. Mục tiêu thực sự là thực hiện các bài kiểm thử theo MASTG và đối chiếu kết quả với MASVS.
