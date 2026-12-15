@@ -1,3 +1,4 @@
+& $env:ADB shell settings put global http_proxy 10.4.110.79:8089 <br> đổi thành proxy như vậy để có mạng nếu chạy lại mobsf thì đổi lại thành 127.0.0.1:1337
 <img width="995" height="1012" alt="PixPin_2026-12-09_14-11-22" src="https://github.com/user-attachments/assets/023517d1-d563-4ba8-9338-5fca558a29c6" />
 <img width="955" height="535" alt="PixPin_2026-12-09_14-16-14" src="https://github.com/user-attachments/assets/132db961-d77d-4d65-88b1-06f2ef82e9c4" />
 <img width="1220" height="962" alt="image" src="https://github.com/user-attachments/assets/6c19f32c-3955-42b1-bba7-f417835a1cc1" />
