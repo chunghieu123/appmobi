@@ -1,4 +1,3 @@
-
 # Hướng dẫn trích xuất APK từ điện thoại thật và cài đặt vào LDPlayer 9 bằng ADB
 
 Dưới đây là quy trình tổng hợp từ quá trình thực hiện thành công với hai ứng dụng **iGiaLai** và **Evernet**, sử dụng Windows PowerShell.
