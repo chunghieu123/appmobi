@@ -1,5 +1,9 @@
 
-$env:ADB = "C:\Program Files\Netease\MuMuPlayer\nx_main\adb.exe" <br>
+```html
 
-& $env:ADB devices <br>
-& $env:ADB root <br>
+$env:ADB = "C:\Program Files\Netease\MuMuPlayer\nx_main\adb.exe" 
+
+& $env:ADB devices 
+& $env:ADB root
+
+```
