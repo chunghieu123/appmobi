@@ -1,3 +1,6 @@
+tóm tắt là cài android 15 , sau đó tiếp tục cài ứng dụng để ko lỗi ca ->  sau đó thiết lập ca user và sys . sau đó proxy burp và hoàn thành .
+
+
 
 # MuMu Android 15 – Burp Suite CA & MobSF Setup
 
