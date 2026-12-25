@@ -1,0 +1,3 @@
+Nếu có flutter thì dùng libapp.so  
+Nếu react thì dùng js trong resource/asset...
+
