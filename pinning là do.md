@@ -3,3 +3,5 @@ Vì sao Flutter app "lờ" proxy hệ thống
 
 Vậy ProxyPin không phải "thay thế" Burp — nó là lớp trung gian bắt buộc để vượt qua việc Dart không đọc user CA, còn Burp vẫn là nơi bạn phân tích traffic cuối cùng.
 GIẢI THÍCH Vì OPES (app mục tiêu) sẽ kiểm tra: "cert mà server gửi về có được ký bởi CA nào tao tin không?" — và CA đó phải nằm trong APEX store thì OPES mới tin.
+
+Muốn pass pinning trước hết phải bỏ apk ra đầy đủ có cả lib thì cần apktool để decomplie và complie
